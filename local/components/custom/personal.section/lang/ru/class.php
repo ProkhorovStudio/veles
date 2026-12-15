@@ -1,0 +1,3 @@
+<?php
+$MESS['C_CUSTOM_PERSONAL_SECTION_PAGES_MAIN'] = 'Главная';
+$MESS['C_CUSTOM_PERSONAL_SECTION_PAGES_PRIVATE'] = 'Персональные данные';
