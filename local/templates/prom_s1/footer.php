@@ -1,6 +1,14 @@
 <?php if (!defined('B_PROLOG_INCLUDED') || B_PROLOG_INCLUDED !== true) die(); ?>
 
-    <!-- Yandex.Metrika counter -->
+
+<?php
+// Получаем текущий домен (без протокола)
+$currentHost = $_SERVER['HTTP_HOST'] ?? '';
+
+// Загружаем скрипты только для рабочего сайта
+if ($currentHost === 'velesvent.ru' || $currentHost === 'www.velesvent.ru'):?>
+
+ <!-- Yandex.Metrika counter -->
     <script type="text/javascript">
         (function(m,e,t,r,i,k,a){
             m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
@@ -14,6 +22,7 @@
     <noscript><div><img src="https://mc.yandex.ru/watch/105920767" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
     <!-- /Yandex.Metrika counter -->
 
+<?endif;?>
 
 <?php
 
