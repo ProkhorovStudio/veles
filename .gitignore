@@ -1,0 +1,30 @@
+.idea
+/.htaccess
+/upload/
+logs/
+/*.html
+/sitemap*.xml
+~*
+*.log
+/*.sql
+Thumbs.db
+.DS_Store
+._.DS_Store
+/robots.txt
+.ssh
+.lesshst
+.gitconfig
+.bash_history
+log.txt
+.cache
+/bitrix/
+# Бэкапы и мусор
+*.bak
+*.bak-*
+*~
+*.png1
+
+# Локальные настройки окружения
+/.settings.json
+/.settings.default.json
+/.htaccess.restore
