@@ -1,0 +1,46 @@
+<?
+$aMenuLinks = Array(
+	Array(
+		"Производство", 
+		"/company/photo/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Сертификаты", 
+		"/company/certificates/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Новости", 
+		"/company/news/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Сотрудничество", 
+		"/company/sotrudnichestvo/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Статьи", 
+		"/company/articles/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Техническая информация", 
+		"/company/docs/", 
+		Array(), 
+		Array(), 
+		"" 
+	)
+);
+?>
