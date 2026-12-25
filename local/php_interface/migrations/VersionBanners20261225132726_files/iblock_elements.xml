@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<items iblockUid="content:bannerindex" exchangeVersion="2" >
+<item>
+ <field name="ACTIVE">
+  <value>Y</value>
+ </field>
+ <field name="ACTIVE_FROM"/>
+ <field name="ACTIVE_TO"/>
+ <field name="SORT">
+  <value>500</value>
+ </field>
+ <field name="NAME">
+  <value>Баннер</value>
+ </field>
+ <field name="PREVIEW_PICTURE">
+  <value name="_____ _ &#x430;&#x43D;&#x43D;&#x435;&#x440; 2000 &#x43D;&#x430; 900 (1).jpg" content_type="image/jpeg" type="file">iblock/db7/vt2qyw61a5ynh1hsoxulaqao9xpokfj4.jpg</value>
+ </field>
+ <field name="PREVIEW_TEXT"/>
+ <field name="PREVIEW_TEXT_TYPE">
+  <value>text</value>
+ </field>
+ <field name="DETAIL_PICTURE"/>
+ <field name="DETAIL_TEXT"/>
+ <field name="DETAIL_TEXT_TYPE">
+  <value>text</value>
+ </field>
+ <field name="CODE"/>
+ <field name="TAGS"/>
+ <field name="XML_ID">
+  <value>664</value>
+ </field>
+ <field name="IBLOCK_SECTION"/>
+ <field name="IPROPERTY_TEMPLATES"/>
+</item>
+
+</items>
