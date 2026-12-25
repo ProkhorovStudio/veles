@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<items iblockUid="content:prom_contacts_s1" exchangeVersion="2" >
+<item>
+ <field name="ACTIVE">
+  <value>Y</value>
+ </field>
+ <field name="ACTIVE_FROM">
+  <value>01.07.2025</value>
+ </field>
+ <field name="ACTIVE_TO"/>
+ <field name="SORT">
+  <value>500</value>
+ </field>
+ <field name="NAME">
+  <value>Магазин</value>
+ </field>
+ <field name="PREVIEW_PICTURE">
+  <value name="e9gesgowpiyz9sicq373ma3k57ajsla0.jpg" content_type="image/png" type="file">iblock/32e/rsepcp453lwwr89ip6xxwlyxsy4e0xg8.jpg</value>
+ </field>
+ <field name="PREVIEW_TEXT"/>
+ <field name="PREVIEW_TEXT_TYPE">
+  <value>text</value>
+ </field>
+ <field name="DETAIL_PICTURE"/>
+ <field name="DETAIL_TEXT"/>
+ <field name="DETAIL_TEXT_TYPE">
+  <value>text</value>
+ </field>
+ <field name="CODE">
+  <value>magazin</value>
+ </field>
+ <field name="TAGS"/>
+ <field name="XML_ID">
+  <value>243</value>
+ </field>
+ <field name="IBLOCK_SECTION">
+  <value section_depth_level="1" section_code="moskva">Москва, отдел продаж</value>
+ </field>
+ <field name="IPROPERTY_TEMPLATES"/>
+ <property name="MAP">
+  <value>55.432309468463,37.543406813492</value>
+ </property>
+ <property name="CITY">
+  <value>Москва</value>
+ </property>
+ <property name="ADDRESS">
+  <value>Московская область, г. Подольск, ул. Комсомольская, д. 59, оф. 302</value>
+ </property>
+ <property name="PHONE">
+  <value>+7 (499) 755 98 11</value>
+ </property>
+ <property name="EMAIL">
+  <value> info@velesvent.ru </value>
+ </property>
+ <property name="WORK_TIME">
+  <value description="&#x41F;&#x43D;-&#x41F;&#x442;:">09:00-18:00</value>
+  <value description="C&#x431;-&#x412;&#x441;:">Выходной</value>
+ </property>
+</item>
+<item>
+ <field name="ACTIVE">
+  <value>Y</value>
+ </field>
+ <field name="ACTIVE_FROM">
+  <value>01.07.2025</value>
+ </field>
+ <field name="ACTIVE_TO"/>
+ <field name="SORT">
+  <value>500</value>
+ </field>
+ <field name="NAME">
+  <value>Москва, склад</value>
+ </field>
+ <field name="PREVIEW_PICTURE">
+  <value name="n3wn2gdcworj5o3f1ygadmhocx5gkm62.jpg" content_type="image/png" type="file">iblock/503/1veyta7y95e7p13uue00dlqp03kryvnl.jpg</value>
+ </field>
+ <field name="PREVIEW_TEXT"/>
+ <field name="PREVIEW_TEXT_TYPE">
+  <value>text</value>
+ </field>
+ <field name="DETAIL_PICTURE"/>
+ <field name="DETAIL_TEXT"/>
+ <field name="DETAIL_TEXT_TYPE">
+  <value>text</value>
+ </field>
+ <field name="CODE">
+  <value>moskva_sklad</value>
+ </field>
+ <field name="TAGS"/>
+ <field name="XML_ID">
+  <value>503</value>
+ </field>
+ <field name="IBLOCK_SECTION">
+  <value section_depth_level="1" section_code="moskva_sklad">Москва, склад</value>
+ </field>
+ <field name="IPROPERTY_TEMPLATES"/>
+ <property name="MAP">
+  <value>55.433185,37.587784</value>
+ </property>
+ <property name="CITY">
+  <value>Москва</value>
+ </property>
+ <property name="ADDRESS">
+  <value>Московская область , г. Подольск, Домодедовское шоссе, 18а</value>
+ </property>
+ <property name="PHONE"/>
+ <property name="EMAIL">
+  <value>salesmsk@velesvent.ru</value>
+ </property>
+ <property name="WORK_TIME">
+  <value description="&#x41F;&#x43D;-&#x41F;&#x442;:">09:00-18:00</value>
+  <value description="C&#x431;-&#x412;&#x441;:">Выходной</value>
+ </property>
+</item>
+<item>
+ <field name="ACTIVE">
+  <value>Y</value>
+ </field>
+ <field name="ACTIVE_FROM">
+  <value>01.07.2025</value>
+ </field>
+ <field name="ACTIVE_TO"/>
+ <field name="SORT">
+  <value>500</value>
+ </field>
+ <field name="NAME">
+  <value>Производство</value>
+ </field>
+ <field name="PREVIEW_PICTURE">
+  <value name="73posic4cafda55uoiluw57pim8o2rpl.jpg" content_type="image/jpeg" type="file">iblock/405/m78w3nwoid5d3txmffdq5j9p4iq9y0hi.jpg</value>
+ </field>
+ <field name="PREVIEW_TEXT"/>
+ <field name="PREVIEW_TEXT_TYPE">
+  <value>text</value>
+ </field>
+ <field name="DETAIL_PICTURE"/>
+ <field name="DETAIL_TEXT"/>
+ <field name="DETAIL_TEXT_TYPE">
+  <value>text</value>
+ </field>
+ <field name="CODE">
+  <value>proizvodstvo</value>
+ </field>
+ <field name="TAGS"/>
+ <field name="XML_ID">
+  <value>504</value>
+ </field>
+ <field name="IBLOCK_SECTION">
+  <value section_depth_level="1" section_code="proizvodstvo">Производство</value>
+ </field>
+ <field name="IPROPERTY_TEMPLATES"/>
+ <property name="MAP">
+  <value>57.029368,53.99757</value>
+ </property>
+ <property name="CITY"/>
+ <property name="ADDRESS">
+  <value>Республика Удмуртия, г. Воткинск , уд Победы 2</value>
+ </property>
+ <property name="PHONE">
+  <value>+7 977 399 01 66</value>
+ </property>
+ <property name="EMAIL"/>
+ <property name="WORK_TIME"/>
+</item>
+<item>
+ <field name="ACTIVE">
+  <value>Y</value>
+ </field>
+ <field name="ACTIVE_FROM">
+  <value>01.07.2025</value>
+ </field>
+ <field name="ACTIVE_TO"/>
+ <field name="SORT">
+  <value>500</value>
+ </field>
+ <field name="NAME">
+  <value>Нижний Новгород</value>
+ </field>
+ <field name="PREVIEW_PICTURE">
+  <value name="smj0vyrovbnyu6uskq5x34zsf5he39q7.jpg" content_type="image/png" type="file">iblock/564/vx771632xle9y7e6h6niro9l4x82vchq.jpg</value>
+ </field>
+ <field name="PREVIEW_TEXT"/>
+ <field name="PREVIEW_TEXT_TYPE">
+  <value>text</value>
+ </field>
+ <field name="DETAIL_PICTURE"/>
+ <field name="DETAIL_TEXT"/>
+ <field name="DETAIL_TEXT_TYPE">
+  <value>text</value>
+ </field>
+ <field name="CODE">
+  <value>nizhniy_novgorod</value>
+ </field>
+ <field name="TAGS"/>
+ <field name="XML_ID">
+  <value>505</value>
+ </field>
+ <field name="IBLOCK_SECTION">
+  <value section_depth_level="1" section_code="nizhniy_novgorod">Нижний Новгород</value>
+ </field>
+ <field name="IPROPERTY_TEMPLATES"/>
+ <property name="MAP">
+  <value>56.233269,43.968437</value>
+ </property>
+ <property name="CITY">
+  <value>Нижний Новгород</value>
+ </property>
+ <property name="ADDRESS">
+  <value>Нижний Новгород , ул. Вятская 6</value>
+ </property>
+ <property name="PHONE">
+  <value>+7 987 088 68 69</value>
+ </property>
+ <property name="EMAIL">
+  <value>salesnzh@velesvent.ru</value>
+ </property>
+ <property name="WORK_TIME"/>
+</item>
+<item>
+ <field name="ACTIVE">
+  <value>Y</value>
+ </field>
+ <field name="ACTIVE_FROM">
+  <value>01.07.2025</value>
+ </field>
+ <field name="ACTIVE_TO"/>
+ <field name="SORT">
+  <value>500</value>
+ </field>
+ <field name="NAME">
+  <value>Уфа</value>
+ </field>
+ <field name="PREVIEW_PICTURE">
+  <value name="vjywvqiy0whr6rmms6q4cz3lt0b84swe.jpeg" content_type="image/jpeg" type="file">iblock/3b7/y3107k8qsvtk1l3co7hq6dhh4pjb4jrb.jpeg</value>
+ </field>
+ <field name="PREVIEW_TEXT"/>
+ <field name="PREVIEW_TEXT_TYPE">
+  <value>text</value>
+ </field>
+ <field name="DETAIL_PICTURE"/>
+ <field name="DETAIL_TEXT"/>
+ <field name="DETAIL_TEXT_TYPE">
+  <value>text</value>
+ </field>
+ <field name="CODE">
+  <value>ufa</value>
+ </field>
+ <field name="TAGS"/>
+ <field name="XML_ID">
+  <value>506</value>
+ </field>
+ <field name="IBLOCK_SECTION">
+  <value section_depth_level="1" section_code="ufa">Уфа</value>
+ </field>
+ <field name="IPROPERTY_TEMPLATES"/>
+ <property name="MAP">
+  <value>54.83118,56.085946</value>
+ </property>
+ <property name="CITY">
+  <value>Уфа</value>
+ </property>
+ <property name="ADDRESS">
+  <value>Уфа, ул. Ульяновых, д. 65, к 7, офис 43</value>
+ </property>
+ <property name="PHONE"/>
+ <property name="EMAIL">
+  <value>salesufa@velesvent.ru</value>
+ </property>
+ <property name="WORK_TIME">
+  <value description="&#x41F;&#x43D;-&#x41F;&#x442;:">08:00-17:00</value>
+  <value description="C&#x431;-&#x412;&#x441;:">Выходной</value>
+ </property>
+</item>
+<item>
+ <field name="ACTIVE">
+  <value>Y</value>
+ </field>
+ <field name="ACTIVE_FROM">
+  <value>01.07.2025</value>
+ </field>
+ <field name="ACTIVE_TO"/>
+ <field name="SORT">
+  <value>500</value>
+ </field>
+ <field name="NAME">
+  <value>Краснодар</value>
+ </field>
+ <field name="PREVIEW_PICTURE">
+  <value name="kc0xsx3nan0szlkddzw3wzts7z4jx1dy.jpeg" content_type="image/jpeg" type="file">medialibrary/f76/kc0xsx3nan0szlkddzw3wzts7z4jx1dy.jpeg</value>
+ </field>
+ <field name="PREVIEW_TEXT"/>
+ <field name="PREVIEW_TEXT_TYPE">
+  <value>text</value>
+ </field>
+ <field name="DETAIL_PICTURE"/>
+ <field name="DETAIL_TEXT"/>
+ <field name="DETAIL_TEXT_TYPE">
+  <value>text</value>
+ </field>
+ <field name="CODE">
+  <value>krasnodar</value>
+ </field>
+ <field name="TAGS"/>
+ <field name="XML_ID">
+  <value>507</value>
+ </field>
+ <field name="IBLOCK_SECTION">
+  <value section_depth_level="1" section_code="krasnodar">Краснодар</value>
+ </field>
+ <field name="IPROPERTY_TEMPLATES"/>
+ <property name="MAP">
+  <value>45.037012,39.083838</value>
+ </property>
+ <property name="CITY">
+  <value>Краснодар</value>
+ </property>
+ <property name="ADDRESS">
+  <value>Краснодар, ул. Уральская, 144</value>
+ </property>
+ <property name="PHONE"/>
+ <property name="EMAIL">
+  <value>saleskrd@velesvent.ru</value>
+ </property>
+ <property name="WORK_TIME">
+  <value description="&#x41F;&#x43D;-&#x41F;&#x442;:">08:00-17:00</value>
+  <value description="C&#x431;-&#x412;&#x441;:">Выходной</value>
+ </property>
+</item>
+<item>
+ <field name="ACTIVE">
+  <value>Y</value>
+ </field>
+ <field name="ACTIVE_FROM">
+  <value>25.12.2026</value>
+ </field>
+ <field name="ACTIVE_TO"/>
+ <field name="SORT">
+  <value>500</value>
+ </field>
+ <field name="NAME">
+  <value>Санкт-Петербург</value>
+ </field>
+ <field name="PREVIEW_PICTURE">
+  <value name="IMG_20261214_145651.jpg" content_type="image/jpeg" type="file">iblock/e89/1wal3zoe4hpty0azha71vjukbg5tes78.jpg</value>
+ </field>
+ <field name="PREVIEW_TEXT"/>
+ <field name="PREVIEW_TEXT_TYPE">
+  <value>text</value>
+ </field>
+ <field name="DETAIL_PICTURE"/>
+ <field name="DETAIL_TEXT"/>
+ <field name="DETAIL_TEXT_TYPE">
+  <value>text</value>
+ </field>
+ <field name="CODE">
+  <value>sankt_peterburg</value>
+ </field>
+ <field name="TAGS"/>
+ <field name="XML_ID">
+  <value>706</value>
+ </field>
+ <field name="IBLOCK_SECTION">
+  <value section_depth_level="1" section_code="sankt_peterburg_sklad">Санкт-Петербург, склад</value>
+ </field>
+ <field name="IPROPERTY_TEMPLATES"/>
+ <property name="MAP">
+  <value>59.88084,30.504631</value>
+ </property>
+ <property name="CITY">
+  <value>Санкт-Петербург</value>
+ </property>
+ <property name="ADDRESS">
+  <value>Санкт-Петербург, проспект Большевиков, 52к7Д</value>
+ </property>
+ <property name="PHONE">
+  <value>+7 987 088-68-69</value>
+ </property>
+ <property name="EMAIL">
+  <value>info@velesvent.ru</value>
+ </property>
+ <property name="WORK_TIME">
+  <value description="09:00-18:00">Пн-Пт: </value>
+  <value description="&#x412;&#x44B;&#x445;&#x43E;&#x434;&#x43D;&#x43E;&#x439;">Cб-Вс: </value>
+ </property>
+</item>
+
+</items>
